@@ -490,231 +490,6 @@
       ]
     },
     {
-      "id": "kanban",
-      "title": "Kanban",
-      "description": "Attività raggruppate per fase di lavoro; le schede completate mostrano esempi recenti. Come si usa: aggiungi un’attività dal modulo e scegli il suo stato; apri Dettaglio per consultare o rimuovere una voce; cambia lo stato per spostare la scheda tra le colonne e usa l’esportazione per scaricare l’elenco.",
-      "metrics": [
-        {
-          "label": "Da fare",
-          "value": "3"
-        },
-        {
-          "label": "In corso",
-          "value": "2"
-        },
-        {
-          "label": "In attesa di altri",
-          "value": "2"
-        },
-        {
-          "label": "Fatto negli ultimi 30 giorni",
-          "value": "2"
-        }
-      ],
-      "columns": [
-        "Titolo",
-        "Ente",
-        "Responsabile",
-        "Stato"
-      ],
-      "rows": [
-        [
-          "Verificare schema di deliberazione",
-          "Comune di Borgoverde",
-          "Lumo",
-          "Da fare"
-        ],
-        [
-          "Aggiornare quadro delle nomine",
-          "Comune di Borgoverde",
-          "Vela",
-          "Da fare"
-        ],
-        [
-          "Predisporre ordine del giorno",
-          "Unione dei Comuni del Lago",
-          "Nubi",
-          "Da fare"
-        ],
-        [
-          "Preparare verbale della seduta",
-          "Unione dei Comuni del Lago",
-          "Nubi",
-          "In corso"
-        ],
-        [
-          "Rivedere bozza di regolamento",
-          "Unione dei Comuni del Lago",
-          "Vela",
-          "In corso"
-        ],
-        [
-          "Raccogliere riscontro su convenzione",
-          "Comune di Valfiorita",
-          "Vela",
-          "In attesa di altri"
-        ],
-        [
-          "Confermare dati per relazione annuale",
-          "Comune di Valfiorita",
-          "Lumo",
-          "In attesa di altri"
-        ],
-        [
-          "Archiviare nota di coordinamento",
-          "Comune di Borgoverde",
-          "Lumo",
-          "Fatto"
-        ],
-        [
-          "Verificare elenco delle presenze",
-          "Comune di Valfiorita",
-          "Nubi",
-          "Fatto"
-        ]
-      ],
-      "form": [
-        "Titolo",
-        "Ente",
-        "Responsabile",
-        "Stato"
-      ],
-      "files": [
-        "export"
-      ]
-    },
-    {
-      "id": "in-attesa",
-      "title": "Registro attività",
-      "description": "Registro dimostrativo degli accessi e delle operazioni sui task. Come si usa: consulta le registrazioni e cerca una voce nell’elenco; il modulo consente di aggiungere un esempio, mentre Dettaglio mostra i campi della riga; filtra per utente e usa l’esportazione per scaricare il registro.",
-      "metrics": [
-        {
-          "label": "In attesa",
-          "value": "3"
-        },
-        {
-          "label": "Attesa oltre 7 giorni",
-          "value": "2"
-        },
-        {
-          "label": "Solleciti registrati",
-          "value": "4"
-        }
-      ],
-      "columns": [
-        "Quando",
-        "Utente",
-        "Azione",
-        "Oggetto",
-        "Dettagli"
-      ],
-      "rows": [
-        [
-          "04/12/2026 09:02",
-          "Sistema",
-          "Promemoria email",
-          "Task: schema di deliberazione",
-          "Promemoria giornaliero inviato"
-        ],
-        [
-          "04/12/2026 08:45",
-          "Segretario",
-          "Accesso",
-          "Piattaforma",
-          "Accesso effettuato"
-        ],
-        [
-          "04/12/2026 08:52",
-          "Istruttore amministrativo",
-          "Modifica task",
-          "Raccogliere riscontro su convenzione",
-          "Descrizione aggiornata"
-        ],
-        [
-          "04/12/2026 09:10",
-          "Ufficio personale",
-          "Cambio stato",
-          "Verificare quadro delle nomine",
-          "Stato aggiornato a Da fare"
-        ],
-        [
-          "04/12/2026 09:18",
-          "Segretario",
-          "Sollecito registrato",
-          "Raccogliere riscontro su convenzione",
-          "Richiesto riscontro all'ufficio competente"
-        ],
-        [
-          "03/12/2026 16:40",
-          "Sistema",
-          "Promemoria email",
-          "Task in scadenza",
-          "Promemoria giornaliero inviato"
-        ],
-        [
-          "03/12/2026 14:25",
-          "Istruttore amministrativo",
-          "Creazione task",
-          "Verificare aggiornamento delle deleghe",
-          "Task creato e assegnato"
-        ],
-        [
-          "03/12/2026 11:06",
-          "Ufficio personale",
-          "Modifica task",
-          "Completare la ricognizione degli atti",
-          "Scadenza aggiornata"
-        ],
-        [
-          "03/12/2026 10:32",
-          "Segretario",
-          "Cambio stato",
-          "Preparare verbale della seduta",
-          "Stato aggiornato a In corso"
-        ],
-        [
-          "02/12/2026 15:50",
-          "Istruttore amministrativo",
-          "Sollecito registrato",
-          "Confermare dati per relazione annuale",
-          "Richiesto riscontro sui dati"
-        ],
-        [
-          "02/12/2026 09:15",
-          "Ufficio personale",
-          "Accesso",
-          "Piattaforma",
-          "Accesso effettuato"
-        ],
-        [
-          "01/12/2026 08:30",
-          "Sistema",
-          "Promemoria email",
-          "Task aperti",
-          "Promemoria giornaliero inviato"
-        ]
-      ],
-      "form": [
-        "Quando",
-        "Utente",
-        "Azione",
-        "Oggetto",
-        "Dettagli"
-      ],
-      "behavior": {
-        "v": 1,
-        "filters": [
-          {
-            "column": 1,
-            "kind": "values"
-          }
-        ]
-      },
-      "files": [
-        "export"
-      ]
-    },
-    {
       "id": "scadenzario",
       "title": "Scadenzario adempimenti",
       "description": "Adempimenti ricorrenti con prossima scadenza, categoria ed ente. Gli esempi di riferimenti sono indicativi e non costituiscono consulenza normativa. Come si usa: inserisci un adempimento dal modulo; apri Dettaglio per consultare o rimuovere una voce; filtra per categoria o ente e usa l’esportazione per scaricare lo scadenzario.",
@@ -1131,6 +906,147 @@
       },
       "files": [
         "export"
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Mail",
+      "description": "Messaggi dimostrativi ricevuti tra novembre e dicembre 2026, con stato e task collegato.",
+      "metrics": [
+        {
+          "label": "Non lette",
+          "value": "7"
+        },
+        {
+          "label": "Da gestire oggi",
+          "value": "3"
+        },
+        {
+          "label": "Trasformate in task",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Ricevuta (data e ora)",
+        "Mittente",
+        "Oggetto",
+        "Casella o ente",
+        "Stato",
+        "Task collegato"
+      ],
+      "rows": [
+        [
+          "30/11/2026 08:42",
+          "protocollo@borgoverde.esempio.it",
+          "Richiesta di verifica dello schema di deliberazione",
+          "Comune di Borgoverde",
+          "Non letta",
+          "Verificare schema di deliberazione"
+        ],
+        [
+          "30/11/2026 10:16",
+          "segreteria@valfiorita.esempio.it",
+          "Riscontro sulla convenzione",
+          "Comune di Valfiorita",
+          "Trasformata in task",
+          "Raccogliere riscontro su convenzione"
+        ],
+        [
+          "01/12/2026 09:05",
+          "ufficio.personale@valfiorita.esempio.it",
+          "Aggiornamento delle deleghe",
+          "Comune di Valfiorita",
+          "Non letta",
+          "Verificare aggiornamento delle deleghe"
+        ],
+        [
+          "01/12/2026 11:38",
+          "atti@borgoverde.esempio.it",
+          "Documenti per il verbale della seduta",
+          "Comune di Borgoverde",
+          "Letta",
+          "—"
+        ],
+        [
+          "02/12/2026 08:51",
+          "segreteria@unionelago.esempio.it",
+          "Documentazione integrativa per il verbale",
+          "Unione dei Comuni del Lago",
+          "Non letta",
+          "Preparare verbale della seduta"
+        ],
+        [
+          "02/12/2026 14:22",
+          "protocollo@valfiorita.esempio.it",
+          "Dati per la relazione annuale",
+          "Comune di Valfiorita",
+          "Trasformata in task",
+          "Confermare dati per relazione annuale"
+        ],
+        [
+          "03/12/2026 09:17",
+          "ufficio.tecnico@borgoverde.esempio.it",
+          "Bozza aggiornata del regolamento",
+          "Comune di Borgoverde",
+          "Non letta",
+          "Rivedere bozza di regolamento"
+        ],
+        [
+          "03/12/2026 12:04",
+          "segreteria@unionelago.esempio.it",
+          "Contributi per il piano annuale",
+          "Unione dei Comuni del Lago",
+          "Archiviata",
+          "—"
+        ],
+        [
+          "04/12/2026 08:15",
+          "protocollo@borgoverde.esempio.it",
+          "Atti da ordinare dopo la seduta",
+          "Comune di Borgoverde",
+          "Non letta",
+          "Ordinare gli atti della seduta"
+        ],
+        [
+          "04/12/2026 09:02",
+          "segreteria@valfiorita.esempio.it",
+          "Nota di coordinamento: richiesta di conferma",
+          "Comune di Valfiorita",
+          "Non letta",
+          "Completare nota di coordinamento"
+        ],
+        [
+          "04/12/2026 10:26",
+          "atti@unionelago.esempio.it",
+          "Riepilogo delle sedute di dicembre",
+          "Unione dei Comuni del Lago",
+          "Non letta",
+          "Preparare il riepilogo delle sedute"
+        ],
+        [
+          "05/12/2026 08:47",
+          "ufficio.programmazione@unionelago.esempio.it",
+          "Calendario degli adempimenti di dicembre",
+          "Unione dei Comuni del Lago",
+          "Letta",
+          "—"
+        ],
+        [
+          "07/12/2026 09:31",
+          "protocollo@valfiorita.esempio.it",
+          "Schede aggiornate dei procedimenti",
+          "Comune di Valfiorita",
+          "Non letta",
+          "Verificare le schede dei procedimenti"
+        ]
+      ],
+      "form": [
+        "Ricevuta (data e ora)",
+        "Mittente",
+        "Oggetto",
+        "Casella o ente",
+        "Stato",
+        "Task collegato"
       ]
     }
   ],

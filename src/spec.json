@@ -13,20 +13,20 @@
           "value": "15"
         },
         {
-          "label": "Scaduti",
-          "value": "3"
+          "label": "4",
+          "value": "Scaduti"
         },
         {
           "label": "In scadenza questa settimana",
           "value": "4"
         },
         {
-          "label": "In attesa di altri",
-          "value": "3"
+          "label": "3",
+          "value": "In attesa di altri"
         },
         {
-          "label": "Assegnati a me",
-          "value": "6"
+          "label": "5",
+          "value": "Assegnati a me"
         },
         {
           "label": "Adempimenti a 14 giorni",
@@ -44,42 +44,105 @@
         [
           "Verificare schema di deliberazione",
           "Comune di Borgoverde",
-          "12/06/2026",
+          "28/11/2026",
           "Urgente",
-          "Da fare"
+          "Scaduto"
         ],
         [
           "Raccogliere riscontro su convenzione",
           "Comune di Valfiorita",
-          "10/06/2026",
+          "05/12/2026",
           "Alta",
           "In attesa di altri"
         ],
         [
           "Preparare verbale della seduta",
           "Unione dei Comuni del Lago",
-          "14/06/2026",
+          "08/12/2026",
           "Alta",
           "In corso"
         ],
         [
           "Aggiornare quadro delle nomine",
           "Comune di Borgoverde",
-          "09/06/2026",
+          "30/11/2026",
           "Media",
-          "Da fare"
+          "Scaduto"
         ],
         [
           "Confermare dati per relazione annuale",
           "Comune di Valfiorita",
-          "16/06/2026",
+          "09/12/2026",
           "Media",
           "In attesa di altri"
         ],
         [
           "Rivedere bozza di regolamento",
           "Unione dei Comuni del Lago",
-          "18/06/2026",
+          "12/12/2026",
+          "Bassa",
+          "In corso"
+        ],
+        [
+          "Ordinare gli atti della seduta",
+          "Comune di Borgoverde",
+          "02/12/2026",
+          "Media",
+          "Scaduto"
+        ],
+        [
+          "Completare nota di coordinamento",
+          "Comune di Valfiorita",
+          "06/12/2026",
+          "Alta",
+          "Scaduto"
+        ],
+        [
+          "Verificare aggiornamento delle deleghe",
+          "Comune di Valfiorita",
+          "07/12/2026",
+          "Alta",
+          "Da fare"
+        ],
+        [
+          "Preparare il riepilogo delle sedute",
+          "Unione dei Comuni del Lago",
+          "10/12/2026",
+          "Media",
+          "In corso"
+        ],
+        [
+          "Completare la ricognizione degli atti",
+          "Comune di Borgoverde",
+          "11/12/2026",
+          "Media",
+          "Da fare"
+        ],
+        [
+          "Rivedere il calendario delle riunioni",
+          "Comune di Valfiorita",
+          "16/12/2026",
+          "Bassa",
+          "In corso"
+        ],
+        [
+          "Raccogliere contributi per il piano annuale",
+          "Unione dei Comuni del Lago",
+          "21/12/2026",
+          "Alta",
+          "In attesa di altri"
+        ],
+        [
+          "Verificare le schede dei procedimenti",
+          "Comune di Borgoverde",
+          "08/01/2027",
+          "Media",
+          "Da fare"
+        ],
+        [
+          "Predisporre la nota di coordinamento",
+          "Comune di Valfiorita",
+          "15/01/2027",
           "Bassa",
           "In corso"
         ]

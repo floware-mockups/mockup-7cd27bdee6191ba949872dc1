@@ -6,7 +6,7 @@
     {
       "id": "cruscotto",
       "title": "Cruscotto",
-      "description": "Panoramica delle attività e delle prossime scadenze, con riepiloghi per priorità e attese.",
+      "description": "Panoramica delle attività e delle prossime scadenze, con riepiloghi per priorità e attese. Come si usa: consulta i riepiloghi e cerca le attività nell’elenco; per inserire una voce compila il modulo in fondo e premi Aggiungi, oppure apri Dettaglio per rimuoverla; filtra per ente, priorità o stato e usa l’esportazione per scaricare il riepilogo.",
       "metrics": [
         {
           "label": "Task aperti",
@@ -38,7 +38,8 @@
         "Ente",
         "Scadenza",
         "Priorità",
-        "Stato"
+        "Stato",
+        "Collegamento casella email"
       ],
       "rows": [
         [
@@ -46,105 +47,120 @@
           "Comune di Borgoverde",
           "28/11/2026",
           "Urgente",
-          "Scaduto"
+          "Scaduto",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Raccogliere riscontro su convenzione",
           "Comune di Valfiorita",
           "05/12/2026",
           "Alta",
-          "In attesa di altri"
+          "In attesa di altri",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Preparare verbale della seduta",
           "Unione dei Comuni del Lago",
           "08/12/2026",
           "Alta",
-          "In corso"
+          "In corso",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Aggiornare quadro delle nomine",
           "Comune di Borgoverde",
           "30/11/2026",
           "Media",
-          "Scaduto"
+          "Scaduto",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Confermare dati per relazione annuale",
           "Comune di Valfiorita",
           "09/12/2026",
           "Media",
-          "In attesa di altri"
+          "In attesa di altri",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Rivedere bozza di regolamento",
           "Unione dei Comuni del Lago",
           "12/12/2026",
           "Bassa",
-          "In corso"
+          "In corso",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Ordinare gli atti della seduta",
           "Comune di Borgoverde",
           "02/12/2026",
           "Media",
-          "Scaduto"
+          "Scaduto",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Completare nota di coordinamento",
           "Comune di Valfiorita",
           "06/12/2026",
           "Alta",
-          "Scaduto"
+          "Scaduto",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Verificare aggiornamento delle deleghe",
           "Comune di Valfiorita",
           "07/12/2026",
           "Alta",
-          "Da fare"
+          "Da fare",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Preparare il riepilogo delle sedute",
           "Unione dei Comuni del Lago",
           "10/12/2026",
           "Media",
-          "In corso"
+          "In corso",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Completare la ricognizione degli atti",
           "Comune di Borgoverde",
           "11/12/2026",
           "Media",
-          "Da fare"
+          "Da fare",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Rivedere il calendario delle riunioni",
           "Comune di Valfiorita",
           "16/12/2026",
           "Bassa",
-          "In corso"
+          "In corso",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Raccogliere contributi per il piano annuale",
           "Unione dei Comuni del Lago",
           "21/12/2026",
           "Alta",
-          "In attesa di altri"
+          "In attesa di altri",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Verificare le schede dei procedimenti",
           "Comune di Borgoverde",
           "08/01/2027",
           "Media",
-          "Da fare"
+          "Da fare",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ],
         [
           "Predisporre la nota di coordinamento",
           "Comune di Valfiorita",
           "15/01/2027",
           "Bassa",
-          "In corso"
+          "In corso",
+          "Non collegata: serve autorizzazione Google o Microsoft"
         ]
       ],
       "form": [
@@ -153,12 +169,32 @@
         "Scadenza",
         "Priorità",
         "Stato"
+      ],
+      "behavior": {
+        "v": 1,
+        "filters": [
+          {
+            "column": 1,
+            "kind": "values"
+          },
+          {
+            "column": 3,
+            "kind": "values"
+          },
+          {
+            "column": 4,
+            "kind": "values"
+          }
+        ]
+      },
+      "files": [
+        "export"
       ]
     },
     {
       "id": "task",
       "title": "Task",
-      "description": "Elenco delle attività assegnate ai tre enti, con priorità, scadenza e stato aggiornati.",
+      "description": "Elenco delle attività assegnate ai tre enti, con priorità, scadenza e stato aggiornati. Come si usa: inserisci una nuova attività dal modulo; per modificare o rimuovere una voce apri Dettaglio; filtra per stato, ordina dalle intestazioni e usa l’esportazione per scaricare l’elenco.",
       "metrics": [
         {
           "label": "Da fare",
@@ -464,12 +500,15 @@
             ]
           }
         ]
-      }
+      },
+      "files": [
+        "export"
+      ]
     },
     {
       "id": "kanban",
       "title": "Kanban",
-      "description": "Attività raggruppate per fase di lavoro; le schede completate mostrano esempi recenti.",
+      "description": "Attività raggruppate per fase di lavoro; le schede completate mostrano esempi recenti. Come si usa: aggiungi un’attività dal modulo e scegli il suo stato; apri Dettaglio per consultare o rimuovere una voce; cambia lo stato per spostare la scheda tra le colonne e usa l’esportazione per scaricare l’elenco.",
       "metrics": [
         {
           "label": "Da fare",
@@ -555,12 +594,15 @@
         "Ente",
         "Responsabile",
         "Stato"
+      ],
+      "files": [
+        "export"
       ]
     },
     {
       "id": "in-attesa",
       "title": "Registro attività",
-      "description": "Registro dimostrativo degli accessi e delle operazioni sui task.",
+      "description": "Registro dimostrativo degli accessi e delle operazioni sui task. Come si usa: consulta le registrazioni e cerca una voce nell’elenco; il modulo consente di aggiungere un esempio, mentre Dettaglio mostra i campi della riga; filtra per utente e usa l’esportazione per scaricare il registro.",
       "metrics": [
         {
           "label": "In attesa",
@@ -683,12 +725,15 @@
             "kind": "values"
           }
         ]
-      }
+      },
+      "files": [
+        "export"
+      ]
     },
     {
       "id": "scadenzario",
       "title": "Scadenzario adempimenti",
-      "description": "Adempimenti ricorrenti con prossima scadenza, categoria ed ente. Gli esempi di riferimenti sono indicativi e non costituiscono consulenza normativa.",
+      "description": "Adempimenti ricorrenti con prossima scadenza, categoria ed ente. Gli esempi di riferimenti sono indicativi e non costituiscono consulenza normativa. Come si usa: inserisci un adempimento dal modulo; apri Dettaglio per consultare o rimuovere una voce; filtra per categoria o ente e usa l’esportazione per scaricare lo scadenzario.",
       "metrics": [
         {
           "label": "Adempimenti attivi",
@@ -784,12 +829,28 @@
         "Categoria",
         "Ente",
         "Responsabile"
+      ],
+      "behavior": {
+        "v": 1,
+        "filters": [
+          {
+            "column": 3,
+            "kind": "values"
+          },
+          {
+            "column": 4,
+            "kind": "values"
+          }
+        ]
+      },
+      "files": [
+        "export"
       ]
     },
     {
       "id": "calendario",
       "title": "Calendario",
-      "description": "Scadenze di task e adempimenti in una vista mensile, con date vicine e indicazione dell'ente.",
+      "description": "Scadenze di task e adempimenti in una vista mensile, con date vicine e indicazione dell’ente. Come si usa: inserisci una voce dal modulo indicando la data; apri Dettaglio per consultarla o rimuoverla; cerca e ordina le righe dalle intestazioni, poi usa l’esportazione per scaricare l’elenco.",
       "metrics": [
         {
           "label": "Eventi del mese",
@@ -809,7 +870,8 @@
         "Ora",
         "Voce",
         "Ente",
-        "Tipo"
+        "Tipo",
+        "Collegamento Persona A"
       ],
       "rows": [
         [
@@ -817,56 +879,64 @@
           "09:00",
           "Aggiornare quadro delle nomine",
           "Comune di Borgoverde",
-          "Task"
+          "Task",
+          "Non collegato: serve autorizzazione Google o Microsoft"
         ],
         [
           "10/06/2026",
           "11:00",
           "Riscontro su convenzione",
           "Comune di Valfiorita",
-          "Task"
+          "Task",
+          "Non collegato: serve autorizzazione Google o Microsoft"
         ],
         [
           "12/06/2026",
           "10:00",
           "Controllo aggiornamento regolamenti",
           "Comune di Borgoverde",
-          "Adempimento"
+          "Adempimento",
+          "Non collegato: serve autorizzazione Google o Microsoft"
         ],
         [
           "14/06/2026",
           "09:30",
           "Preparare verbale della seduta",
           "Unione dei Comuni del Lago",
-          "Task"
+          "Task",
+          "Non collegato: serve autorizzazione Google o Microsoft"
         ],
         [
           "15/06/2026",
           "12:00",
           "Relazione annuale RPCT",
           "Comune di Borgoverde",
-          "Adempimento"
+          "Adempimento",
+          "Non collegato: serve autorizzazione Google o Microsoft"
         ],
         [
           "16/06/2026",
           "10:00",
           "Confermare dati per relazione annuale",
           "Comune di Valfiorita",
-          "Task"
+          "Task",
+          "Non collegato: serve autorizzazione Google o Microsoft"
         ],
         [
           "18/06/2026",
           "09:00",
           "Referto controlli interni",
           "Comune di Valfiorita",
-          "Adempimento"
+          "Adempimento",
+          "Non collegato: serve autorizzazione Google o Microsoft"
         ],
         [
           "22/06/2026",
           "11:30",
           "Aggiornamento sezione PIAO",
           "Unione dei Comuni del Lago",
-          "Adempimento"
+          "Adempimento",
+          "Non collegato: serve autorizzazione Google o Microsoft"
         ]
       ],
       "form": [
@@ -875,63 +945,15 @@
         "Voce",
         "Ente",
         "Tipo"
-      ]
-    },
-    {
-      "id": "enti",
-      "title": "Enti",
-      "description": "Elenco degli enti convenzionati.",
-      "metrics": [
-        {
-          "label": "Enti registrati",
-          "value": "3"
-        },
-        {
-          "label": "Comuni",
-          "value": "2"
-        },
-        {
-          "label": "Unioni",
-          "value": "1"
-        }
       ],
-      "columns": [
-        "Nome",
-        "Sigla",
-        "Colore",
-        "Note"
-      ],
-      "rows": [
-        [
-          "Comune di Borgoverde",
-          "BV",
-          "Blu",
-          "Ente convenzionato"
-        ],
-        [
-          "Comune di Valfiorita",
-          "VF",
-          "Verde",
-          "Ente convenzionato"
-        ],
-        [
-          "Unione dei Comuni del Lago",
-          "UL",
-          "Arancione",
-          "Ente convenzionato"
-        ]
-      ],
-      "form": [
-        "Nome",
-        "Sigla",
-        "Colore",
-        "Note"
+      "files": [
+        "export"
       ]
     },
     {
       "id": "utenti",
-      "title": "Utenti",
-      "description": "Profili e attività degli utenti della piattaforma.",
+      "title": "Utenti ed enti",
+      "description": "Profili e attività degli utenti della piattaforma. Come si usa: inserisci un profilo dal modulo e seleziona gli enti; apri Dettaglio per consultare o rimuovere una voce; cerca o ordina l’elenco dalle intestazioni e usa l’esportazione per scaricarlo.",
       "metrics": [
         {
           "label": "Utenti registrati",
@@ -987,6 +1009,153 @@
         "Enti",
         "Task aperti",
         "Ultimo accesso"
+      ],
+      "behavior": {
+        "v": 1,
+        "fields": [
+          {
+            "column": 3,
+            "options": [
+              "Comune di Borgoverde",
+              "Comune di Valfiorita",
+              "Unione dei Comuni del Lago"
+            ]
+          }
+        ]
+      },
+      "files": [
+        "export"
+      ]
+    },
+    {
+      "id": "ferie-assenze",
+      "title": "Ferie e assenze",
+      "description": "Richieste e periodi di assenza del Segretario presso gli enti convenzionati. Come si usa: inserisci un periodo dal modulo e seleziona tipo e stato; apri Dettaglio per consultarlo o rimuoverlo; filtra per tipo o stato e usa l’esportazione per scaricare l’elenco.",
+      "metrics": [
+        {
+          "label": "Giorni spettanti 2026",
+          "value": "30 giorni (esempio)"
+        },
+        {
+          "label": "Giorni fruiti",
+          "value": "8 giorni (esempio)"
+        },
+        {
+          "label": "Residui 2026",
+          "value": "22 giorni (esempio)"
+        },
+        {
+          "label": "Residui anno precedente",
+          "value": "4 giorni (esempio)"
+        }
+      ],
+      "columns": [
+        "Tipo",
+        "Dal",
+        "Al",
+        "Giorni",
+        "Ente/i interessati",
+        "Sostituto o vicesegretario",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Ferie",
+          "12/01/2026",
+          "14/01/2026",
+          "3",
+          "Comune di Borgoverde",
+          "Vicesegretario",
+          "Fruita"
+        ],
+        [
+          "Festività soppresse",
+          "16/02/2026",
+          "17/02/2026",
+          "2",
+          "Comune di Valfiorita",
+          "Segretario supplente",
+          "Fruita"
+        ],
+        [
+          "Permesso",
+          "20/03/2026",
+          "20/03/2026",
+          "1",
+          "Unione dei Comuni del Lago",
+          "Vicesegretario",
+          "Fruita"
+        ],
+        [
+          "Ferie",
+          "06/04/2026",
+          "09/04/2026",
+          "4",
+          "Comune di Borgoverde; Comune di Valfiorita",
+          "Vicesegretario",
+          "Autorizzata"
+        ],
+        [
+          "Formazione",
+          "18/05/2026",
+          "19/05/2026",
+          "2",
+          "Unione dei Comuni del Lago",
+          "Segretario supplente",
+          "Autorizzata"
+        ],
+        [
+          "Ferie",
+          "10/08/2026",
+          "14/08/2026",
+          "5",
+          "Comune di Valfiorita",
+          "Vicesegretario",
+          "Richiesta"
+        ],
+        [
+          "Malattia",
+          "07/09/2026",
+          "08/09/2026",
+          "2",
+          "Comune di Borgoverde; Unione dei Comuni del Lago",
+          "Vicesegretario",
+          "Fruita"
+        ],
+        [
+          "Ferie",
+          "02/11/2026",
+          "04/11/2026",
+          "3",
+          "Comune di Borgoverde",
+          "Segretario supplente",
+          "Richiesta"
+        ]
+      ],
+      "form": [
+        "Tipo",
+        "Dal",
+        "Al",
+        "Giorni",
+        "Ente/i interessati",
+        "Sostituto o vicesegretario",
+        "Stato"
+      ],
+      "behavior": {
+        "v": 1,
+        "filters": [
+          {
+            "column": 0,
+            "kind": "values"
+          },
+          {
+            "column": 6,
+            "kind": "values"
+          }
+        ]
+      },
+      "files": [
+        "export"
       ]
     }
   ],

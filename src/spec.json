@@ -13,16 +13,16 @@
           "value": "15"
         },
         {
-          "label": "4",
-          "value": "Scaduti"
+          "label": "Scaduti",
+          "value": "4"
         },
         {
           "label": "In scadenza questa settimana",
           "value": "4"
         },
         {
-          "label": "3",
-          "value": "In attesa di altri"
+          "label": "In attesa di altri",
+          "value": "3"
         },
         {
           "label": "5",
@@ -250,7 +250,7 @@
           "Comune di Borgoverde",
           "28/11/2026",
           "Urgente",
-          "Lumo",
+          "Segretario",
           "Scaduto",
           "Verificare i documenti e predisporre una nota di sintesi.",
           "Nessuna",
@@ -265,7 +265,7 @@
           "Comune di Valfiorita",
           "05/12/2026",
           "Alta",
-          "Vela",
+          "Istruttore amministrativo",
           "In attesa di altri",
           "Raccogliere i contributi degli uffici e aggiornare il fascicolo.",
           "Mensile",
@@ -280,7 +280,7 @@
           "Unione dei Comuni del Lago",
           "08/12/2026",
           "Alta",
-          "Nubi",
+          "Ufficio personale",
           "In corso",
           "Controllare i dati ricevuti e preparare il riepilogo.",
           "Trimestrale",
@@ -295,7 +295,7 @@
           "Comune di Borgoverde",
           "30/11/2026",
           "Media",
-          "Vela",
+          "Segretario",
           "Scaduto",
           "Rivedere la bozza e coordinare i passaggi successivi.",
           "Annuale",
@@ -310,7 +310,7 @@
           "Comune di Valfiorita",
           "09/12/2026",
           "Media",
-          "Lumo",
+          "Istruttore amministrativo",
           "In attesa di altri",
           "Verificare i documenti e predisporre una nota di sintesi.",
           "Nessuna",
@@ -325,7 +325,7 @@
           "Unione dei Comuni del Lago",
           "12/12/2026",
           "Bassa",
-          "Nubi",
+          "Ufficio personale",
           "In corso",
           "Raccogliere i contributi degli uffici e aggiornare il fascicolo.",
           "Mensile",
@@ -340,7 +340,7 @@
           "Comune di Borgoverde",
           "02/12/2026",
           "Media",
-          "Lumo",
+          "Segretario",
           "Scaduto",
           "Controllare i dati ricevuti e preparare il riepilogo.",
           "Trimestrale",
@@ -355,7 +355,7 @@
           "Comune di Valfiorita",
           "06/12/2026",
           "Alta",
-          "Vela",
+          "Istruttore amministrativo",
           "Scaduto",
           "Rivedere la bozza e coordinare i passaggi successivi.",
           "Annuale",
@@ -370,7 +370,7 @@
           "Comune di Valfiorita",
           "07/12/2026",
           "Alta",
-          "Vela",
+          "Ufficio personale",
           "Da fare",
           "Verificare i documenti e predisporre una nota di sintesi.",
           "Nessuna",
@@ -385,7 +385,7 @@
           "Unione dei Comuni del Lago",
           "10/12/2026",
           "Media",
-          "Nubi",
+          "Segretario",
           "In corso",
           "Raccogliere i contributi degli uffici e aggiornare il fascicolo.",
           "Mensile",
@@ -400,7 +400,7 @@
           "Comune di Borgoverde",
           "11/12/2026",
           "Media",
-          "Lumo",
+          "Istruttore amministrativo",
           "Da fare",
           "Controllare i dati ricevuti e preparare il riepilogo.",
           "Trimestrale",
@@ -415,7 +415,7 @@
           "Comune di Valfiorita",
           "16/12/2026",
           "Bassa",
-          "Vela",
+          "Ufficio personale",
           "In corso",
           "Rivedere la bozza e coordinare i passaggi successivi.",
           "Annuale",
@@ -430,7 +430,7 @@
           "Unione dei Comuni del Lago",
           "21/12/2026",
           "Alta",
-          "Nubi",
+          "Segretario",
           "In attesa di altri",
           "Verificare i documenti e predisporre una nota di sintesi.",
           "Nessuna",
@@ -445,7 +445,7 @@
           "Comune di Borgoverde",
           "08/01/2027",
           "Media",
-          "Lumo",
+          "Istruttore amministrativo",
           "Da fare",
           "Raccogliere i contributi degli uffici e aggiornare il fascicolo.",
           "Mensile",
@@ -460,7 +460,7 @@
           "Comune di Valfiorita",
           "15/01/2027",
           "Bassa",
-          "Vela",
+          "Ufficio personale",
           "In corso",
           "Controllare i dati ricevuti e preparare il riepilogo.",
           "Trimestrale",
@@ -593,7 +593,7 @@
           "Annuale",
           "Anticorruzione",
           "Comune di Borgoverde",
-          "Lumo"
+          "Segretario"
         ],
         [
           "Referto controlli interni",
@@ -601,7 +601,7 @@
           "Annuale",
           "Controlli",
           "Comune di Valfiorita",
-          "Vela"
+          "Istruttore amministrativo"
         ],
         [
           "Aggiornamento sezione PIAO",
@@ -609,7 +609,7 @@
           "Annuale",
           "Programmazione",
           "Unione dei Comuni del Lago",
-          "Nubi"
+          "Ufficio personale"
         ],
         [
           "Verifica pubblicazioni trasparenza",
@@ -617,7 +617,7 @@
           "Trimestrale",
           "Trasparenza",
           "Comune di Borgoverde",
-          "Vela"
+          "Segretario"
         ],
         [
           "Ricognizione incarichi",
@@ -625,7 +625,7 @@
           "Semestrale",
           "Personale",
           "Comune di Valfiorita",
-          "Nubi"
+          "Istruttore amministrativo"
         ],
         [
           "Riesame misure organizzative",
@@ -633,7 +633,7 @@
           "Annuale",
           "Organizzazione",
           "Unione dei Comuni del Lago",
-          "Lumo"
+          "Ufficio personale"
         ],
         [
           "Controllo aggiornamento regolamenti",
@@ -641,7 +641,7 @@
           "Trimestrale",
           "Atti e regolamenti",
           "Comune di Borgoverde",
-          "Lumo"
+          "Segretario"
         ],
         [
           "Verifica archivio deliberazioni",
@@ -649,7 +649,7 @@
           "Mensile",
           "Archivio",
           "Comune di Valfiorita",
-          "Vela"
+          "Istruttore amministrativo"
         ]
       ],
       "form": [
@@ -672,6 +672,16 @@
           {
             "column": 4,
             "kind": "values"
+          }
+        ],
+        "fields": [
+          {
+            "column": 5,
+            "options": [
+              "Segretario",
+              "Istruttore amministrativo",
+              "Ufficio personale"
+            ]
           }
         ]
       },
@@ -748,14 +758,14 @@
           "Task"
         ],
         [
-          "15/06/2026",
+          "15/12/2026",
           "09:00",
           "Referto controlli interni",
           "Comune di Valfiorita",
           "Adempimento"
         ],
         [
-          "22/06/2026",
+          "22/12/2026",
           "11:30",
           "Aggiornamento sezione PIAO",
           "Unione dei Comuni del Lago",

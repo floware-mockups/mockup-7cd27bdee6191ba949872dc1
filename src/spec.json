@@ -1014,7 +1014,8 @@
         "Oggetto",
         "Casella o ente",
         "Stato",
-        "Task collegato"
+        "Task proposto",
+        "Proposta"
       ],
       "rows": [
         [
@@ -1023,7 +1024,8 @@
           "Richiesta di verifica dello schema di deliberazione",
           "Comune di Borgoverde",
           "Non letta",
-          "Verificare schema di deliberazione"
+          "Verificare schema di deliberazione — scadenza 08/12/2026",
+          "Da confermare"
         ],
         [
           "30/11/2026 10:16",
@@ -1031,7 +1033,8 @@
           "Riscontro sulla convenzione",
           "Comune di Valfiorita",
           "Trasformata in task",
-          "Raccogliere riscontro su convenzione"
+          "Raccogliere riscontro su convenzione — scadenza 12/12/2026",
+          "Confermata"
         ],
         [
           "01/12/2026 09:05",
@@ -1039,15 +1042,8 @@
           "Aggiornamento delle deleghe",
           "Comune di Valfiorita",
           "Non letta",
-          "Verificare aggiornamento delle deleghe"
-        ],
-        [
-          "01/12/2026 11:38",
-          "atti@borgoverde.esempio.it",
-          "Documenti per il verbale della seduta",
-          "Comune di Borgoverde",
-          "Letta",
-          "—"
+          "Verificare aggiornamento delle deleghe — scadenza 10/12/2026",
+          "Da confermare"
         ],
         [
           "02/12/2026 08:51",
@@ -1055,7 +1051,8 @@
           "Documentazione integrativa per il verbale",
           "Unione dei Comuni del Lago",
           "Non letta",
-          "Preparare verbale della seduta"
+          "Preparare verbale della seduta — scadenza 11/12/2026",
+          "Da confermare"
         ],
         [
           "02/12/2026 14:22",
@@ -1063,7 +1060,8 @@
           "Dati per la relazione annuale",
           "Comune di Valfiorita",
           "Trasformata in task",
-          "Confermare dati per relazione annuale"
+          "Confermare dati per relazione annuale — scadenza 14/12/2026",
+          "Confermata"
         ],
         [
           "03/12/2026 09:17",
@@ -1071,15 +1069,8 @@
           "Bozza aggiornata del regolamento",
           "Comune di Borgoverde",
           "Non letta",
-          "Rivedere bozza di regolamento"
-        ],
-        [
-          "03/12/2026 12:04",
-          "segreteria@unionelago.esempio.it",
-          "Contributi per il piano annuale",
-          "Unione dei Comuni del Lago",
-          "Archiviata",
-          "—"
+          "Rivedere bozza di regolamento — scadenza 15/12/2026",
+          "Da confermare"
         ],
         [
           "04/12/2026 08:15",
@@ -1087,7 +1078,8 @@
           "Atti da ordinare dopo la seduta",
           "Comune di Borgoverde",
           "Non letta",
-          "Ordinare gli atti della seduta"
+          "Ordinare gli atti della seduta — scadenza 12/12/2026",
+          "Da confermare"
         ],
         [
           "04/12/2026 09:02",
@@ -1095,7 +1087,8 @@
           "Nota di coordinamento: richiesta di conferma",
           "Comune di Valfiorita",
           "Non letta",
-          "Completare nota di coordinamento"
+          "Completare nota di coordinamento — scadenza 14/12/2026",
+          "Scartata"
         ],
         [
           "04/12/2026 10:26",
@@ -1103,23 +1096,8 @@
           "Riepilogo delle sedute di dicembre",
           "Unione dei Comuni del Lago",
           "Non letta",
-          "Preparare il riepilogo delle sedute"
-        ],
-        [
-          "05/12/2026 08:47",
-          "ufficio.programmazione@unionelago.esempio.it",
-          "Calendario degli adempimenti di dicembre",
-          "Unione dei Comuni del Lago",
-          "Letta",
-          "—"
-        ],
-        [
-          "07/12/2026 09:31",
-          "protocollo@valfiorita.esempio.it",
-          "Schede aggiornate dei procedimenti",
-          "Comune di Valfiorita",
-          "Letta",
-          "Verificare le schede dei procedimenti"
+          "Preparare il riepilogo delle sedute — scadenza 16/12/2026",
+          "Da confermare"
         ]
       ],
       "form": [
@@ -1128,13 +1106,24 @@
         "Oggetto",
         "Casella o ente",
         "Stato",
-        "Task collegato"
+        "Task proposto",
+        "Proposta"
       ],
       "chartColumn": 4,
       "behavior": {
         "v": 1,
         "striped": true,
-        "stripe": "blue"
+        "stripe": "blue",
+        "fields": [
+          {
+            "column": 6,
+            "options": [
+              "Da confermare",
+              "Confermata",
+              "Scartata"
+            ]
+          }
+        ]
       }
     },
     {
@@ -1144,90 +1133,108 @@
       "metrics": [
         {
           "label": "Sezioni documentate",
-          "value": "7"
+          "value": "8"
         },
         {
           "label": "Funzioni spiegate",
-          "value": "4"
+          "value": "22"
         }
       ],
       "columns": [
         "Sezione",
-        "A cosa serve",
+        "Funzione",
         "Come si usa",
         "Suggerimento"
       ],
       "rows": [
         [
           "Cruscotto",
-          "Riepiloga task, priorità e scadenze.",
-          "Consulta gli indicatori e cerca le attività nell’elenco.",
-          "Parti da qui per individuare ciò che richiede attenzione."
+          "Contatori",
+          "Leggi gli indicatori in alto per vedere task aperti, scaduti e in attesa.",
+          "Usali per individuare subito le priorità."
+        ],
+        [
+          "Cruscotto",
+          "Riepiloghi",
+          "Consulta le attività e le prossime scadenze nella tabella.",
+          "Controlla ente, priorità e stato insieme."
+        ],
+        [
+          "Tutte le pagine",
+          "Filtri",
+          "Scegli un valore nei filtri sopra la tabella, dove disponibili.",
+          "Puoi restringere l’elenco per stato, ente, priorità o tipo."
+        ],
+        [
+          "Tutte le pagine",
+          "Ricerca",
+          "Digita un termine nella ricerca della tabella.",
+          "Prova con una parte del titolo o del nome dell’ente."
         ],
         [
           "Task",
-          "Gestisce attività, responsabili, scadenze e stato.",
+          "Aggiungi",
           "Compila il modulo in fondo alla pagina e premi Aggiungi.",
-          "Usa il filtro per stato per concentrarti sulle attività da seguire."
+          "Inserisci almeno un titolo chiaro e una scadenza utile."
         ],
         [
-          "Scadenzario",
-          "Raccoglie gli adempimenti ricorrenti e le relative date.",
-          "Cerca o ordina le voci e filtra per categoria o ente.",
-          "Controlla con anticipo le prossime scadenze."
+          "Tutte le pagine",
+          "Dettaglio",
+          "Premi Dettaglio sulla riga per consultare tutti i campi.",
+          "Controlla i dati prima di intervenire sulla voce."
         ],
         [
-          "Calendario",
-          "Mostra le date di task e adempimenti in un elenco ordinabile.",
-          "Consulta le date e usa la ricerca per trovare una voce.",
-          "La colonna Data permette di ordinare gli eventi cronologicamente."
+          "Task e Cruscotto",
+          "Cambia stato",
+          "Premi Cambia stato sulla riga e seleziona il nuovo stato.",
+          "Verifica poi la voce usando il filtro per stato."
         ],
         [
-          "Utenti ed enti",
-          "Raccoglie i profili dimostrativi e gli enti associati.",
-          "Cerca o ordina i profili dalle intestazioni della tabella.",
-          "I nomi e i dati presenti sono esempi di fantasia."
+          "Tutte le pagine",
+          "Rimuovi",
+          "Apri Dettaglio e scegli Rimuovi sulla riga da eliminare.",
+          "Controlla con attenzione la voce selezionata."
         ],
         [
-          "Ferie e assenze",
-          "Riepiloga periodi, tipologie e stato delle assenze.",
-          "Consulta le richieste e filtra per tipo o stato.",
-          "Verifica gli enti interessati e il periodo indicato."
+          "Tutte le pagine",
+          "Esporta Excel",
+          "Usa il comando di esportazione nella pagina interessata.",
+          "Applica prima i filtri se vuoi un elenco più mirato."
+        ],
+        [
+          "Tutte le pagine",
+          "Esporta PDF",
+          "Usa il comando di esportazione per scaricare il riepilogo in PDF.",
+          "Controlla i dati e i filtri prima di scaricare."
+        ],
+        [
+          "Prototipo",
+          "Ripristina demo",
+          "Premi Ripristina demo per riportare l’esempio ai dati iniziali.",
+          "Le modifiche dimostrative verranno annullate."
         ],
         [
           "Mail",
-          "Mostra messaggi dimostrativi e il loro stato.",
-          "Consulta l’oggetto e il task collegato nella tabella.",
-          "Il collegamento a una casella reale richiede l’integrazione dell’app."
+          "Task proposto",
+          "Leggi il titolo e la scadenza suggeriti nella colonna Task proposto.",
+          "Verifica la proposta prima di usarla come attività."
         ],
         [
-          "Filtri",
-          "Riduce l’elenco ai valori utili, come stato, ente o priorità.",
-          "Seleziona un valore nel filtro disponibile sopra la tabella.",
-          "Combina la ricerca con l’ordinamento delle intestazioni."
+          "Mail",
+          "Proposta",
+          "Seleziona Da confermare, Confermata o Scartata nella colonna Proposta.",
+          "Conferma solo dopo aver controllato il messaggio."
         ],
         [
-          "Esportazione Excel/PDF",
-          "Scarica un riepilogo o l’elenco della pagina nei formati disponibili.",
-          "Usa il comando di esportazione nella pagina interessata.",
-          "Controlla i filtri applicati prima di esportare."
-        ],
-        [
-          "Dettaglio",
-          "Apre tutti i campi di una singola riga.",
-          "Seleziona Dettaglio sulla riga che vuoi consultare.",
-          "Da qui puoi anche rimuovere la voce."
-        ],
-        [
-          "Cambio stato",
-          "Aggiorna lo stato di una riga quando la pagina ha una colonna di stato.",
-          "Usa Cambia stato sulla riga interessata.",
-          "Il filtro per stato aiuta a verificare il risultato."
+          "Ferie e assenze",
+          "Residui ferie",
+          "Consulta gli indicatori dei giorni fruiti e residui.",
+          "I valori mostrati sono dimostrativi: verifica il conteggio effettivo."
         ]
       ],
       "form": [
         "Sezione",
-        "A cosa serve",
+        "Funzione",
         "Come si usa",
         "Suggerimento"
       ],

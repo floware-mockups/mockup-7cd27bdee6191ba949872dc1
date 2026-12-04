@@ -120,72 +120,240 @@
         "Scadenza",
         "Priorità",
         "Responsabile",
-        "Stato"
+        "Stato",
+        "Descrizione",
+        "Ricorrenza",
+        "Promemoria",
+        "In attesa di",
+        "Dal (ultimo sollecito)",
+        "Checklist",
+        "Giorni di attesa"
       ],
       "rows": [
         [
           "Verificare schema di deliberazione",
           "Comune di Borgoverde",
-          "12/06/2026",
+          "28/11/2026",
           "Urgente",
           "Lumo",
-          "Da fare"
+          "Scaduto",
+          "Verificare i documenti e predisporre una nota di sintesi.",
+          "Nessuna",
+          "3",
+          "—",
+          "—",
+          "Documenti verificati; nota predisposta",
+          "—"
         ],
         [
           "Raccogliere riscontro su convenzione",
           "Comune di Valfiorita",
-          "10/06/2026",
+          "05/12/2026",
           "Alta",
           "Vela",
-          "In attesa di altri"
+          "In attesa di altri",
+          "Raccogliere i contributi degli uffici e aggiornare il fascicolo.",
+          "Mensile",
+          "7",
+          "Riscontro dell'ufficio competente",
+          "01/12/2026",
+          "Dati raccolti; fascicolo aggiornato",
+          "3"
         ],
         [
           "Preparare verbale della seduta",
           "Unione dei Comuni del Lago",
-          "14/06/2026",
+          "08/12/2026",
           "Alta",
           "Nubi",
-          "In corso"
+          "In corso",
+          "Controllare i dati ricevuti e preparare il riepilogo.",
+          "Trimestrale",
+          "2",
+          "Documentazione integrativa",
+          "03/12/2026",
+          "Riscontro controllato; riepilogo preparato",
+          "—"
         ],
         [
           "Aggiornare quadro delle nomine",
           "Comune di Borgoverde",
-          "09/06/2026",
+          "30/11/2026",
           "Media",
           "Vela",
-          "Da fare"
+          "Scaduto",
+          "Rivedere la bozza e coordinare i passaggi successivi.",
+          "Annuale",
+          "5",
+          "Conferma dell'ente",
+          "—",
+          "Bozza rivista; passaggi coordinati",
+          "—"
         ],
         [
           "Confermare dati per relazione annuale",
           "Comune di Valfiorita",
-          "16/06/2026",
+          "09/12/2026",
           "Media",
           "Lumo",
-          "In attesa di altri"
+          "In attesa di altri",
+          "Verificare i documenti e predisporre una nota di sintesi.",
+          "Nessuna",
+          "3",
+          "—",
+          "—",
+          "Documenti verificati; nota predisposta",
+          "—"
         ],
         [
           "Rivedere bozza di regolamento",
           "Unione dei Comuni del Lago",
-          "18/06/2026",
+          "12/12/2026",
           "Bassa",
           "Nubi",
-          "In corso"
+          "In corso",
+          "Raccogliere i contributi degli uffici e aggiornare il fascicolo.",
+          "Mensile",
+          "7",
+          "Riscontro dell'ufficio competente",
+          "01/12/2026",
+          "Dati raccolti; fascicolo aggiornato",
+          "—"
         ],
         [
           "Ordinare gli atti della seduta",
           "Comune di Borgoverde",
-          "06/06/2026",
+          "02/12/2026",
           "Media",
           "Lumo",
-          "Scaduto"
+          "Scaduto",
+          "Controllare i dati ricevuti e preparare il riepilogo.",
+          "Trimestrale",
+          "2",
+          "Documentazione integrativa",
+          "03/12/2026",
+          "Riscontro controllato; riepilogo preparato",
+          "—"
         ],
         [
           "Completare nota di coordinamento",
           "Comune di Valfiorita",
-          "07/06/2026",
+          "06/12/2026",
           "Alta",
           "Vela",
-          "Scaduto"
+          "Scaduto",
+          "Rivedere la bozza e coordinare i passaggi successivi.",
+          "Annuale",
+          "5",
+          "Conferma dell'ente",
+          "—",
+          "Bozza rivista; passaggi coordinati",
+          "—"
+        ],
+        [
+          "Verificare aggiornamento delle deleghe",
+          "Comune di Valfiorita",
+          "07/12/2026",
+          "Alta",
+          "Vela",
+          "Da fare",
+          "Verificare i documenti e predisporre una nota di sintesi.",
+          "Nessuna",
+          "3",
+          "—",
+          "—",
+          "Documenti verificati; nota predisposta",
+          "—"
+        ],
+        [
+          "Preparare il riepilogo delle sedute",
+          "Unione dei Comuni del Lago",
+          "10/12/2026",
+          "Media",
+          "Nubi",
+          "In corso",
+          "Raccogliere i contributi degli uffici e aggiornare il fascicolo.",
+          "Mensile",
+          "7",
+          "Riscontro dell'ufficio competente",
+          "01/12/2026",
+          "Dati raccolti; fascicolo aggiornato",
+          "—"
+        ],
+        [
+          "Completare la ricognizione degli atti",
+          "Comune di Borgoverde",
+          "11/12/2026",
+          "Media",
+          "Lumo",
+          "Da fare",
+          "Controllare i dati ricevuti e preparare il riepilogo.",
+          "Trimestrale",
+          "2",
+          "Documentazione integrativa",
+          "03/12/2026",
+          "Riscontro controllato; riepilogo preparato",
+          "—"
+        ],
+        [
+          "Rivedere il calendario delle riunioni",
+          "Comune di Valfiorita",
+          "16/12/2026",
+          "Bassa",
+          "Vela",
+          "In corso",
+          "Rivedere la bozza e coordinare i passaggi successivi.",
+          "Annuale",
+          "5",
+          "Conferma dell'ente",
+          "—",
+          "Bozza rivista; passaggi coordinati",
+          "—"
+        ],
+        [
+          "Raccogliere contributi per il piano annuale",
+          "Unione dei Comuni del Lago",
+          "21/12/2026",
+          "Alta",
+          "Nubi",
+          "In attesa di altri",
+          "Verificare i documenti e predisporre una nota di sintesi.",
+          "Nessuna",
+          "3",
+          "—",
+          "03/12/2026",
+          "Documenti verificati; nota predisposta",
+          "1"
+        ],
+        [
+          "Verificare le schede dei procedimenti",
+          "Comune di Borgoverde",
+          "08/01/2027",
+          "Media",
+          "Lumo",
+          "Da fare",
+          "Raccogliere i contributi degli uffici e aggiornare il fascicolo.",
+          "Mensile",
+          "7",
+          "Riscontro dell'ufficio competente",
+          "01/12/2026",
+          "Dati raccolti; fascicolo aggiornato",
+          "—"
+        ],
+        [
+          "Predisporre la nota di coordinamento",
+          "Comune di Valfiorita",
+          "15/01/2027",
+          "Bassa",
+          "Vela",
+          "In corso",
+          "Controllare i dati ricevuti e preparare il riepilogo.",
+          "Trimestrale",
+          "2",
+          "Documentazione integrativa",
+          "03/12/2026",
+          "Riscontro controllato; riepilogo preparato",
+          "—"
         ]
       ],
       "form": [
@@ -194,8 +362,46 @@
         "Scadenza",
         "Priorità",
         "Responsabile",
-        "Stato"
-      ]
+        "Stato",
+        "Descrizione",
+        "Ricorrenza",
+        "Promemoria",
+        "In attesa di",
+        "Dal (ultimo sollecito)",
+        "Checklist",
+        "Giorni di attesa"
+      ],
+      "behavior": {
+        "v": 1,
+        "filters": [
+          {
+            "column": 5,
+            "kind": "values"
+          }
+        ],
+        "fields": [
+          {
+            "column": 4,
+            "options": [
+              "Segretario",
+              "Istruttore amministrativo",
+              "Ufficio personale"
+            ]
+          },
+          {
+            "column": 7,
+            "options": [
+              "Nessuna",
+              "Settimanale",
+              "Mensile",
+              "Bimestrale",
+              "Trimestrale",
+              "Semestrale",
+              "Annuale"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "kanban",
@@ -290,8 +496,8 @@
     },
     {
       "id": "in-attesa",
-      "title": "In attesa di altri",
-      "description": "Attività ferme in attesa di risposte o documenti, ordinate dalla più datata; annotare qui il sollecito effettuato.",
+      "title": "Registro attività",
+      "description": "Registro dimostrativo degli accessi e delle operazioni sui task.",
       "metrics": [
         {
           "label": "In attesa",
@@ -307,71 +513,114 @@
         }
       ],
       "columns": [
-        "Titolo",
-        "Ente",
-        "In attesa di",
-        "Dal",
-        "Giorni di attesa",
-        "Responsabile"
+        "Quando",
+        "Utente",
+        "Azione",
+        "Oggetto",
+        "Dettagli"
       ],
       "rows": [
         [
+          "04/12/2026 09:02",
+          "Sistema",
+          "Promemoria email",
+          "Task: schema di deliberazione",
+          "Promemoria giornaliero inviato"
+        ],
+        [
+          "04/12/2026 08:45",
+          "Segretario",
+          "Accesso",
+          "Piattaforma",
+          "Accesso effettuato"
+        ],
+        [
+          "04/12/2026 08:52",
+          "Istruttore amministrativo",
+          "Modifica task",
           "Raccogliere riscontro su convenzione",
-          "Comune di Valfiorita",
-          "Conferma della bozza",
-          "28/05/2026",
-          "12",
-          "Vela"
+          "Descrizione aggiornata"
         ],
         [
+          "04/12/2026 09:10",
+          "Ufficio personale",
+          "Cambio stato",
+          "Verificare quadro delle nomine",
+          "Stato aggiornato a Da fare"
+        ],
+        [
+          "04/12/2026 09:18",
+          "Segretario",
+          "Sollecito registrato",
+          "Raccogliere riscontro su convenzione",
+          "Richiesto riscontro all'ufficio competente"
+        ],
+        [
+          "03/12/2026 16:40",
+          "Sistema",
+          "Promemoria email",
+          "Task in scadenza",
+          "Promemoria giornaliero inviato"
+        ],
+        [
+          "03/12/2026 14:25",
+          "Istruttore amministrativo",
+          "Creazione task",
+          "Verificare aggiornamento delle deleghe",
+          "Task creato e assegnato"
+        ],
+        [
+          "03/12/2026 11:06",
+          "Ufficio personale",
+          "Modifica task",
+          "Completare la ricognizione degli atti",
+          "Scadenza aggiornata"
+        ],
+        [
+          "03/12/2026 10:32",
+          "Segretario",
+          "Cambio stato",
+          "Preparare verbale della seduta",
+          "Stato aggiornato a In corso"
+        ],
+        [
+          "02/12/2026 15:50",
+          "Istruttore amministrativo",
+          "Sollecito registrato",
           "Confermare dati per relazione annuale",
-          "Comune di Valfiorita",
-          "Dati riepilogativi",
-          "02/06/2026",
-          "7",
-          "Lumo"
+          "Richiesto riscontro sui dati"
         ],
         [
-          "Acquisire osservazioni sul regolamento",
-          "Unione dei Comuni del Lago",
-          "Osservazioni degli uffici",
-          "05/06/2026",
-          "4",
-          "Nubi"
+          "02/12/2026 09:15",
+          "Ufficio personale",
+          "Accesso",
+          "Piattaforma",
+          "Accesso effettuato"
         ],
         [
-          "Verificare quadro delle sostituzioni",
-          "Comune di Borgoverde",
-          "Riscontro dell'ufficio",
-          "06/06/2026",
-          "3",
-          "Vela"
-        ],
-        [
-          "Completare allegati alla nota",
-          "Unione dei Comuni del Lago",
-          "Prospetto aggiornato",
-          "07/06/2026",
-          "2",
-          "Lumo"
-        ],
-        [
-          "Confermare disponibilità per la seduta",
-          "Comune di Borgoverde",
-          "Conferma delle presenze",
-          "08/06/2026",
-          "1",
-          "Nubi"
+          "01/12/2026 08:30",
+          "Sistema",
+          "Promemoria email",
+          "Task aperti",
+          "Promemoria giornaliero inviato"
         ]
       ],
       "form": [
-        "Titolo",
-        "Ente",
-        "In attesa di",
-        "Dal",
-        "Giorni di attesa",
-        "Responsabile"
-      ]
+        "Quando",
+        "Utente",
+        "Azione",
+        "Oggetto",
+        "Dettagli"
+      ],
+      "behavior": {
+        "v": 1,
+        "filters": [
+          {
+            "column": 1,
+            "kind": "values"
+          }
+        ]
+      }
     },
     {
       "id": "scadenzario",
@@ -563,6 +812,118 @@
         "Voce",
         "Ente",
         "Tipo"
+      ]
+    },
+    {
+      "id": "enti",
+      "title": "Enti",
+      "description": "Elenco degli enti convenzionati.",
+      "metrics": [
+        {
+          "label": "Enti registrati",
+          "value": "3"
+        },
+        {
+          "label": "Comuni",
+          "value": "2"
+        },
+        {
+          "label": "Unioni",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Nome",
+        "Sigla",
+        "Colore",
+        "Note"
+      ],
+      "rows": [
+        [
+          "Comune di Borgoverde",
+          "BV",
+          "Blu",
+          "Ente convenzionato"
+        ],
+        [
+          "Comune di Valfiorita",
+          "VF",
+          "Verde",
+          "Ente convenzionato"
+        ],
+        [
+          "Unione dei Comuni del Lago",
+          "UL",
+          "Arancione",
+          "Ente convenzionato"
+        ]
+      ],
+      "form": [
+        "Nome",
+        "Sigla",
+        "Colore",
+        "Note"
+      ]
+    },
+    {
+      "id": "utenti",
+      "title": "Utenti",
+      "description": "Profili e attività degli utenti della piattaforma.",
+      "metrics": [
+        {
+          "label": "Utenti registrati",
+          "value": "3"
+        },
+        {
+          "label": "Amministratori",
+          "value": "1"
+        },
+        {
+          "label": "Task aperti",
+          "value": "15"
+        }
+      ],
+      "columns": [
+        "Nome",
+        "Email",
+        "Ruolo",
+        "Enti",
+        "Task aperti",
+        "Ultimo accesso"
+      ],
+      "rows": [
+        [
+          "Segretario",
+          "segretario@esempio.it",
+          "Amministratore",
+          "Comune di Borgoverde; Comune di Valfiorita; Unione dei Comuni del Lago",
+          "4",
+          "04/12/2026"
+        ],
+        [
+          "Istruttore amministrativo",
+          "istruttore@esempio.it",
+          "Utente",
+          "Comune di Borgoverde; Comune di Valfiorita",
+          "7",
+          "03/12/2026"
+        ],
+        [
+          "Ufficio personale",
+          "personale@esempio.it",
+          "Utente",
+          "Comune di Valfiorita; Unione dei Comuni del Lago",
+          "4",
+          "02/12/2026"
+        ]
+      ],
+      "form": [
+        "Nome",
+        "Email",
+        "Ruolo",
+        "Enti",
+        "Task aperti",
+        "Ultimo accesso"
       ]
     }
   ],

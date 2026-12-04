@@ -29,8 +29,8 @@
           "value": "Assegnati a me"
         },
         {
-          "label": "Adempimenti a 14 giorni",
-          "value": "2"
+          "label": "Email non lette — dimostrativo: serve collegare la casella",
+          "value": "7"
         }
       ],
       "columns": [
@@ -38,8 +38,7 @@
         "Ente",
         "Scadenza",
         "Priorità",
-        "Stato",
-        "Collegamento casella email"
+        "Stato"
       ],
       "rows": [
         [
@@ -47,120 +46,105 @@
           "Comune di Borgoverde",
           "28/11/2026",
           "Urgente",
-          "Scaduto",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "Scaduto"
         ],
         [
           "Raccogliere riscontro su convenzione",
           "Comune di Valfiorita",
           "05/12/2026",
           "Alta",
-          "In attesa di altri",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "In attesa di altri"
         ],
         [
           "Preparare verbale della seduta",
           "Unione dei Comuni del Lago",
           "08/12/2026",
           "Alta",
-          "In corso",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "In corso"
         ],
         [
           "Aggiornare quadro delle nomine",
           "Comune di Borgoverde",
           "30/11/2026",
           "Media",
-          "Scaduto",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "Scaduto"
         ],
         [
           "Confermare dati per relazione annuale",
           "Comune di Valfiorita",
           "09/12/2026",
           "Media",
-          "In attesa di altri",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "In attesa di altri"
         ],
         [
           "Rivedere bozza di regolamento",
           "Unione dei Comuni del Lago",
           "12/12/2026",
           "Bassa",
-          "In corso",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "In corso"
         ],
         [
           "Ordinare gli atti della seduta",
           "Comune di Borgoverde",
           "02/12/2026",
           "Media",
-          "Scaduto",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "Scaduto"
         ],
         [
           "Completare nota di coordinamento",
           "Comune di Valfiorita",
           "06/12/2026",
           "Alta",
-          "Scaduto",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "Scaduto"
         ],
         [
           "Verificare aggiornamento delle deleghe",
           "Comune di Valfiorita",
           "07/12/2026",
           "Alta",
-          "Da fare",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "Da fare"
         ],
         [
           "Preparare il riepilogo delle sedute",
           "Unione dei Comuni del Lago",
           "10/12/2026",
           "Media",
-          "In corso",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "In corso"
         ],
         [
           "Completare la ricognizione degli atti",
           "Comune di Borgoverde",
           "11/12/2026",
           "Media",
-          "Da fare",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "Da fare"
         ],
         [
           "Rivedere il calendario delle riunioni",
           "Comune di Valfiorita",
           "16/12/2026",
           "Bassa",
-          "In corso",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "In corso"
         ],
         [
           "Raccogliere contributi per il piano annuale",
           "Unione dei Comuni del Lago",
           "21/12/2026",
           "Alta",
-          "In attesa di altri",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "In attesa di altri"
         ],
         [
           "Verificare le schede dei procedimenti",
           "Comune di Borgoverde",
           "08/01/2027",
           "Media",
-          "Da fare",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "Da fare"
         ],
         [
           "Predisporre la nota di coordinamento",
           "Comune di Valfiorita",
           "15/01/2027",
           "Bassa",
-          "In corso",
-          "Non collegata: serve autorizzazione Google o Microsoft"
+          "In corso"
         ]
       ],
       "form": [
@@ -759,7 +743,7 @@
       "rows": [
         [
           "Relazione annuale RPCT",
-          "15/06/2026",
+          "30/11/2026",
           "Annuale",
           "Anticorruzione",
           "Comune di Borgoverde",
@@ -767,7 +751,7 @@
         ],
         [
           "Referto controlli interni",
-          "18/06/2026",
+          "02/12/2026",
           "Annuale",
           "Controlli",
           "Comune di Valfiorita",
@@ -775,7 +759,7 @@
         ],
         [
           "Aggiornamento sezione PIAO",
-          "22/06/2026",
+          "05/12/2026",
           "Annuale",
           "Programmazione",
           "Unione dei Comuni del Lago",
@@ -783,7 +767,7 @@
         ],
         [
           "Verifica pubblicazioni trasparenza",
-          "25/06/2026",
+          "09/12/2026",
           "Trimestrale",
           "Trasparenza",
           "Comune di Borgoverde",
@@ -791,7 +775,7 @@
         ],
         [
           "Ricognizione incarichi",
-          "30/06/2026",
+          "16/12/2026",
           "Semestrale",
           "Personale",
           "Comune di Valfiorita",
@@ -799,7 +783,7 @@
         ],
         [
           "Riesame misure organizzative",
-          "05/07/2026",
+          "21/12/2026",
           "Annuale",
           "Organizzazione",
           "Unione dei Comuni del Lago",
@@ -807,7 +791,7 @@
         ],
         [
           "Controllo aggiornamento regolamenti",
-          "12/06/2026",
+          "08/01/2027",
           "Trimestrale",
           "Atti e regolamenti",
           "Comune di Borgoverde",
@@ -815,7 +799,7 @@
         ],
         [
           "Verifica archivio deliberazioni",
-          "20/07/2026",
+          "15/01/2027",
           "Mensile",
           "Archivio",
           "Comune di Valfiorita",
@@ -870,73 +854,64 @@
         "Ora",
         "Voce",
         "Ente",
-        "Tipo",
-        "Collegamento Persona A"
+        "Tipo"
       ],
       "rows": [
         [
-          "09/06/2026",
+          "30/11/2026",
           "09:00",
           "Aggiornare quadro delle nomine",
           "Comune di Borgoverde",
-          "Task",
-          "Non collegato: serve autorizzazione Google o Microsoft"
+          "Task"
         ],
         [
-          "10/06/2026",
+          "05/12/2026",
           "11:00",
-          "Riscontro su convenzione",
+          "Raccogliere riscontro su convenzione",
           "Comune di Valfiorita",
-          "Task",
-          "Non collegato: serve autorizzazione Google o Microsoft"
+          "Task"
         ],
         [
-          "12/06/2026",
+          "02/12/2026",
           "10:00",
-          "Controllo aggiornamento regolamenti",
+          "Referto controlli interni",
           "Comune di Borgoverde",
-          "Adempimento",
-          "Non collegato: serve autorizzazione Google o Microsoft"
+          "Adempimento"
         ],
         [
-          "14/06/2026",
+          "08/12/2026",
           "09:30",
           "Preparare verbale della seduta",
           "Unione dei Comuni del Lago",
-          "Task",
-          "Non collegato: serve autorizzazione Google o Microsoft"
+          "Task"
         ],
         [
-          "15/06/2026",
+          "30/11/2026",
           "12:00",
-          "Relazione annuale RPCT",
+          "Controllo aggiornamento regolamenti",
           "Comune di Borgoverde",
-          "Adempimento",
-          "Non collegato: serve autorizzazione Google o Microsoft"
+          "Adempimento"
         ],
         [
-          "16/06/2026",
+          "09/12/2026",
           "10:00",
           "Confermare dati per relazione annuale",
           "Comune di Valfiorita",
-          "Task",
-          "Non collegato: serve autorizzazione Google o Microsoft"
+          "Task"
         ],
         [
-          "18/06/2026",
+          "15/06/2026",
           "09:00",
           "Referto controlli interni",
           "Comune di Valfiorita",
-          "Adempimento",
-          "Non collegato: serve autorizzazione Google o Microsoft"
+          "Adempimento"
         ],
         [
           "22/06/2026",
           "11:30",
           "Aggiornamento sezione PIAO",
           "Unione dei Comuni del Lago",
-          "Adempimento",
-          "Non collegato: serve autorizzazione Google o Microsoft"
+          "Adempimento"
         ]
       ],
       "form": [

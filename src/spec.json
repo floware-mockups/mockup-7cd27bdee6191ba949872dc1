@@ -1,0 +1,570 @@
+{
+  "title": "Gestione di task e adempimenti",
+  "description": "Area di lavoro per coordinare attività e scadenze ricorrenti tra enti convenzionati, con panoramica, kanban e calendari. Tutti i nomi e i dati sono di fantasia; le scadenze normative sono esempi dimostrativi.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "cruscotto",
+      "title": "Cruscotto",
+      "description": "Panoramica delle attività e delle prossime scadenze, con riepiloghi per priorità e attese.",
+      "metrics": [
+        {
+          "label": "Task aperti",
+          "value": "15"
+        },
+        {
+          "label": "Scaduti",
+          "value": "3"
+        },
+        {
+          "label": "In scadenza questa settimana",
+          "value": "4"
+        },
+        {
+          "label": "In attesa di altri",
+          "value": "3"
+        },
+        {
+          "label": "Assegnati a me",
+          "value": "6"
+        },
+        {
+          "label": "Adempimenti a 14 giorni",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Ente",
+        "Scadenza",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Verificare schema di deliberazione",
+          "Comune di Borgoverde",
+          "12/06/2026",
+          "Urgente",
+          "Da fare"
+        ],
+        [
+          "Raccogliere riscontro su convenzione",
+          "Comune di Valfiorita",
+          "10/06/2026",
+          "Alta",
+          "In attesa di altri"
+        ],
+        [
+          "Preparare verbale della seduta",
+          "Unione dei Comuni del Lago",
+          "14/06/2026",
+          "Alta",
+          "In corso"
+        ],
+        [
+          "Aggiornare quadro delle nomine",
+          "Comune di Borgoverde",
+          "09/06/2026",
+          "Media",
+          "Da fare"
+        ],
+        [
+          "Confermare dati per relazione annuale",
+          "Comune di Valfiorita",
+          "16/06/2026",
+          "Media",
+          "In attesa di altri"
+        ],
+        [
+          "Rivedere bozza di regolamento",
+          "Unione dei Comuni del Lago",
+          "18/06/2026",
+          "Bassa",
+          "In corso"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Ente",
+        "Scadenza",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "task",
+      "title": "Task",
+      "description": "Elenco delle attività assegnate ai tre enti, con priorità, scadenza e stato aggiornati.",
+      "metrics": [
+        {
+          "label": "Da fare",
+          "value": "6"
+        },
+        {
+          "label": "In corso",
+          "value": "4"
+        },
+        {
+          "label": "In attesa",
+          "value": "3"
+        },
+        {
+          "label": "Fatto di recente",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Ente",
+        "Scadenza",
+        "Priorità",
+        "Responsabile",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Verificare schema di deliberazione",
+          "Comune di Borgoverde",
+          "12/06/2026",
+          "Urgente",
+          "Lumo",
+          "Da fare"
+        ],
+        [
+          "Raccogliere riscontro su convenzione",
+          "Comune di Valfiorita",
+          "10/06/2026",
+          "Alta",
+          "Vela",
+          "In attesa di altri"
+        ],
+        [
+          "Preparare verbale della seduta",
+          "Unione dei Comuni del Lago",
+          "14/06/2026",
+          "Alta",
+          "Nubi",
+          "In corso"
+        ],
+        [
+          "Aggiornare quadro delle nomine",
+          "Comune di Borgoverde",
+          "09/06/2026",
+          "Media",
+          "Vela",
+          "Da fare"
+        ],
+        [
+          "Confermare dati per relazione annuale",
+          "Comune di Valfiorita",
+          "16/06/2026",
+          "Media",
+          "Lumo",
+          "In attesa di altri"
+        ],
+        [
+          "Rivedere bozza di regolamento",
+          "Unione dei Comuni del Lago",
+          "18/06/2026",
+          "Bassa",
+          "Nubi",
+          "In corso"
+        ],
+        [
+          "Ordinare gli atti della seduta",
+          "Comune di Borgoverde",
+          "06/06/2026",
+          "Media",
+          "Lumo",
+          "Scaduto"
+        ],
+        [
+          "Completare nota di coordinamento",
+          "Comune di Valfiorita",
+          "07/06/2026",
+          "Alta",
+          "Vela",
+          "Scaduto"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Ente",
+        "Scadenza",
+        "Priorità",
+        "Responsabile",
+        "Stato"
+      ]
+    },
+    {
+      "id": "kanban",
+      "title": "Kanban",
+      "description": "Attività raggruppate per fase di lavoro; le schede completate mostrano esempi recenti.",
+      "metrics": [
+        {
+          "label": "Da fare",
+          "value": "3"
+        },
+        {
+          "label": "In corso",
+          "value": "2"
+        },
+        {
+          "label": "In attesa di altri",
+          "value": "2"
+        },
+        {
+          "label": "Fatto negli ultimi 30 giorni",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Ente",
+        "Responsabile",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Verificare schema di deliberazione",
+          "Comune di Borgoverde",
+          "Lumo",
+          "Da fare"
+        ],
+        [
+          "Aggiornare quadro delle nomine",
+          "Comune di Borgoverde",
+          "Vela",
+          "Da fare"
+        ],
+        [
+          "Predisporre ordine del giorno",
+          "Unione dei Comuni del Lago",
+          "Nubi",
+          "Da fare"
+        ],
+        [
+          "Preparare verbale della seduta",
+          "Unione dei Comuni del Lago",
+          "Nubi",
+          "In corso"
+        ],
+        [
+          "Rivedere bozza di regolamento",
+          "Unione dei Comuni del Lago",
+          "Vela",
+          "In corso"
+        ],
+        [
+          "Raccogliere riscontro su convenzione",
+          "Comune di Valfiorita",
+          "Vela",
+          "In attesa di altri"
+        ],
+        [
+          "Confermare dati per relazione annuale",
+          "Comune di Valfiorita",
+          "Lumo",
+          "In attesa di altri"
+        ],
+        [
+          "Archiviare nota di coordinamento",
+          "Comune di Borgoverde",
+          "Lumo",
+          "Fatto"
+        ],
+        [
+          "Verificare elenco delle presenze",
+          "Comune di Valfiorita",
+          "Nubi",
+          "Fatto"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Ente",
+        "Responsabile",
+        "Stato"
+      ]
+    },
+    {
+      "id": "in-attesa",
+      "title": "In attesa di altri",
+      "description": "Attività ferme in attesa di risposte o documenti, ordinate dalla più datata; annotare qui il sollecito effettuato.",
+      "metrics": [
+        {
+          "label": "In attesa",
+          "value": "3"
+        },
+        {
+          "label": "Attesa oltre 7 giorni",
+          "value": "2"
+        },
+        {
+          "label": "Solleciti registrati",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Ente",
+        "In attesa di",
+        "Dal",
+        "Giorni di attesa",
+        "Responsabile"
+      ],
+      "rows": [
+        [
+          "Raccogliere riscontro su convenzione",
+          "Comune di Valfiorita",
+          "Conferma della bozza",
+          "28/05/2026",
+          "12",
+          "Vela"
+        ],
+        [
+          "Confermare dati per relazione annuale",
+          "Comune di Valfiorita",
+          "Dati riepilogativi",
+          "02/06/2026",
+          "7",
+          "Lumo"
+        ],
+        [
+          "Acquisire osservazioni sul regolamento",
+          "Unione dei Comuni del Lago",
+          "Osservazioni degli uffici",
+          "05/06/2026",
+          "4",
+          "Nubi"
+        ],
+        [
+          "Verificare quadro delle sostituzioni",
+          "Comune di Borgoverde",
+          "Riscontro dell'ufficio",
+          "06/06/2026",
+          "3",
+          "Vela"
+        ],
+        [
+          "Completare allegati alla nota",
+          "Unione dei Comuni del Lago",
+          "Prospetto aggiornato",
+          "07/06/2026",
+          "2",
+          "Lumo"
+        ],
+        [
+          "Confermare disponibilità per la seduta",
+          "Comune di Borgoverde",
+          "Conferma delle presenze",
+          "08/06/2026",
+          "1",
+          "Nubi"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Ente",
+        "In attesa di",
+        "Dal",
+        "Giorni di attesa",
+        "Responsabile"
+      ]
+    },
+    {
+      "id": "scadenzario",
+      "title": "Scadenzario adempimenti",
+      "description": "Adempimenti ricorrenti con prossima scadenza, categoria ed ente. Gli esempi di riferimenti sono indicativi e non costituiscono consulenza normativa.",
+      "metrics": [
+        {
+          "label": "Adempimenti attivi",
+          "value": "8"
+        },
+        {
+          "label": "In scadenza a 14 giorni",
+          "value": "2"
+        },
+        {
+          "label": "Scaduti",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Adempimento",
+        "Prossima scadenza",
+        "Ricorrenza",
+        "Categoria",
+        "Ente",
+        "Responsabile"
+      ],
+      "rows": [
+        [
+          "Relazione annuale RPCT",
+          "15/06/2026",
+          "Annuale",
+          "Anticorruzione",
+          "Comune di Borgoverde",
+          "Lumo"
+        ],
+        [
+          "Referto controlli interni",
+          "18/06/2026",
+          "Annuale",
+          "Controlli",
+          "Comune di Valfiorita",
+          "Vela"
+        ],
+        [
+          "Aggiornamento sezione PIAO",
+          "22/06/2026",
+          "Annuale",
+          "Programmazione",
+          "Unione dei Comuni del Lago",
+          "Nubi"
+        ],
+        [
+          "Verifica pubblicazioni trasparenza",
+          "25/06/2026",
+          "Trimestrale",
+          "Trasparenza",
+          "Comune di Borgoverde",
+          "Vela"
+        ],
+        [
+          "Ricognizione incarichi",
+          "30/06/2026",
+          "Semestrale",
+          "Personale",
+          "Comune di Valfiorita",
+          "Nubi"
+        ],
+        [
+          "Riesame misure organizzative",
+          "05/07/2026",
+          "Annuale",
+          "Organizzazione",
+          "Unione dei Comuni del Lago",
+          "Lumo"
+        ],
+        [
+          "Controllo aggiornamento regolamenti",
+          "12/06/2026",
+          "Trimestrale",
+          "Atti e regolamenti",
+          "Comune di Borgoverde",
+          "Lumo"
+        ],
+        [
+          "Verifica archivio deliberazioni",
+          "20/07/2026",
+          "Mensile",
+          "Archivio",
+          "Comune di Valfiorita",
+          "Vela"
+        ]
+      ],
+      "form": [
+        "Adempimento",
+        "Prossima scadenza",
+        "Ricorrenza",
+        "Categoria",
+        "Ente",
+        "Responsabile"
+      ]
+    },
+    {
+      "id": "calendario",
+      "title": "Calendario",
+      "description": "Scadenze di task e adempimenti in una vista mensile, con date vicine e indicazione dell'ente.",
+      "metrics": [
+        {
+          "label": "Eventi del mese",
+          "value": "12"
+        },
+        {
+          "label": "Questa settimana",
+          "value": "4"
+        },
+        {
+          "label": "Enti coinvolti",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Voce",
+        "Ente",
+        "Tipo"
+      ],
+      "rows": [
+        [
+          "09/06/2026",
+          "09:00",
+          "Aggiornare quadro delle nomine",
+          "Comune di Borgoverde",
+          "Task"
+        ],
+        [
+          "10/06/2026",
+          "11:00",
+          "Riscontro su convenzione",
+          "Comune di Valfiorita",
+          "Task"
+        ],
+        [
+          "12/06/2026",
+          "10:00",
+          "Controllo aggiornamento regolamenti",
+          "Comune di Borgoverde",
+          "Adempimento"
+        ],
+        [
+          "14/06/2026",
+          "09:30",
+          "Preparare verbale della seduta",
+          "Unione dei Comuni del Lago",
+          "Task"
+        ],
+        [
+          "15/06/2026",
+          "12:00",
+          "Relazione annuale RPCT",
+          "Comune di Borgoverde",
+          "Adempimento"
+        ],
+        [
+          "16/06/2026",
+          "10:00",
+          "Confermare dati per relazione annuale",
+          "Comune di Valfiorita",
+          "Task"
+        ],
+        [
+          "18/06/2026",
+          "09:00",
+          "Referto controlli interni",
+          "Comune di Valfiorita",
+          "Adempimento"
+        ],
+        [
+          "22/06/2026",
+          "11:30",
+          "Aggiornamento sezione PIAO",
+          "Unione dei Comuni del Lago",
+          "Adempimento"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Voce",
+        "Ente",
+        "Tipo"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}

@@ -1,6 +1,6 @@
 {
-  "title": "Gestione di task e adempimenti",
-  "description": "Area di lavoro per coordinare attività e scadenze ricorrenti tra enti convenzionati, con panoramica, kanban e calendari. Tutti i nomi e i dati sono di fantasia; le scadenze normative sono esempi dimostrativi.",
+  "title": "Manager Segreteria",
+  "description": "Gestione coordinata di task, adempimenti e scadenze degli enti convenzionati. Aggiornamento dimostrativo: 4 dicembre 2026.",
   "accent": "indigo",
   "pages": [
     {
@@ -156,6 +156,38 @@
       ],
       "behavior": {
         "v": 1,
+        "striped": true,
+        "stripe": "blue",
+        "rowRules": [
+          {
+            "column": 3,
+            "when": "equals",
+            "value": "Alta",
+            "tone": "orange",
+            "label": "Alta"
+          },
+          {
+            "column": 3,
+            "when": "equals",
+            "value": "Urgente",
+            "tone": "red",
+            "label": "Urgente"
+          },
+          {
+            "column": 4,
+            "when": "equals",
+            "value": "In corso",
+            "tone": "info",
+            "label": "In corso"
+          },
+          {
+            "column": 4,
+            "when": "equals",
+            "value": "Scaduto",
+            "tone": "danger",
+            "label": "Scaduto"
+          }
+        ],
         "filters": [
           {
             "column": 1,
@@ -456,6 +488,45 @@
       ],
       "behavior": {
         "v": 1,
+        "striped": true,
+        "stripe": "blue",
+        "rowRules": [
+          {
+            "column": 3,
+            "when": "equals",
+            "value": "Alta",
+            "tone": "orange",
+            "label": "Alta"
+          },
+          {
+            "column": 3,
+            "when": "equals",
+            "value": "Urgente",
+            "tone": "red",
+            "label": "Urgente"
+          },
+          {
+            "column": 5,
+            "when": "equals",
+            "value": "Fatto",
+            "tone": "success",
+            "label": "Fatto"
+          },
+          {
+            "column": 5,
+            "when": "equals",
+            "value": "In attesa di altri",
+            "tone": "warning",
+            "label": "In attesa"
+          },
+          {
+            "column": 5,
+            "when": "equals",
+            "value": "Scaduto",
+            "tone": "danger",
+            "label": "Scaduto"
+          }
+        ],
         "filters": [
           {
             "column": 5,
@@ -591,6 +662,8 @@
       ],
       "behavior": {
         "v": 1,
+        "striped": true,
+        "stripe": "blue",
         "filters": [
           {
             "column": 3,
@@ -698,7 +771,12 @@
       ],
       "files": [
         "export"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "striped": true,
+        "stripe": "blue"
+      }
     },
     {
       "id": "utenti",
@@ -762,6 +840,8 @@
       ],
       "behavior": {
         "v": 1,
+        "striped": true,
+        "stripe": "blue",
         "fields": [
           {
             "column": 3,
@@ -893,6 +973,8 @@
       ],
       "behavior": {
         "v": 1,
+        "striped": true,
+        "stripe": "blue",
         "filters": [
           {
             "column": 0,
@@ -1036,7 +1118,7 @@
           "protocollo@valfiorita.esempio.it",
           "Schede aggiornate dei procedimenti",
           "Comune di Valfiorita",
-          "Non letta",
+          "Letta",
           "Verificare le schede dei procedimenti"
         ]
       ],
@@ -1047,8 +1129,118 @@
         "Casella o ente",
         "Stato",
         "Task collegato"
-      ]
+      ],
+      "chartColumn": 4,
+      "behavior": {
+        "v": 1,
+        "striped": true,
+        "stripe": "blue"
+      }
+    },
+    {
+      "id": "guida",
+      "title": "Guida",
+      "description": "Istruzioni rapide per orientarsi tra le pagine e usare le funzioni principali.",
+      "metrics": [
+        {
+          "label": "Sezioni documentate",
+          "value": "7"
+        },
+        {
+          "label": "Funzioni spiegate",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Sezione",
+        "A cosa serve",
+        "Come si usa",
+        "Suggerimento"
+      ],
+      "rows": [
+        [
+          "Cruscotto",
+          "Riepiloga task, priorità e scadenze.",
+          "Consulta gli indicatori e cerca le attività nell’elenco.",
+          "Parti da qui per individuare ciò che richiede attenzione."
+        ],
+        [
+          "Task",
+          "Gestisce attività, responsabili, scadenze e stato.",
+          "Compila il modulo in fondo alla pagina e premi Aggiungi.",
+          "Usa il filtro per stato per concentrarti sulle attività da seguire."
+        ],
+        [
+          "Scadenzario",
+          "Raccoglie gli adempimenti ricorrenti e le relative date.",
+          "Cerca o ordina le voci e filtra per categoria o ente.",
+          "Controlla con anticipo le prossime scadenze."
+        ],
+        [
+          "Calendario",
+          "Mostra le date di task e adempimenti in un elenco ordinabile.",
+          "Consulta le date e usa la ricerca per trovare una voce.",
+          "La colonna Data permette di ordinare gli eventi cronologicamente."
+        ],
+        [
+          "Utenti ed enti",
+          "Raccoglie i profili dimostrativi e gli enti associati.",
+          "Cerca o ordina i profili dalle intestazioni della tabella.",
+          "I nomi e i dati presenti sono esempi di fantasia."
+        ],
+        [
+          "Ferie e assenze",
+          "Riepiloga periodi, tipologie e stato delle assenze.",
+          "Consulta le richieste e filtra per tipo o stato.",
+          "Verifica gli enti interessati e il periodo indicato."
+        ],
+        [
+          "Mail",
+          "Mostra messaggi dimostrativi e il loro stato.",
+          "Consulta l’oggetto e il task collegato nella tabella.",
+          "Il collegamento a una casella reale richiede l’integrazione dell’app."
+        ],
+        [
+          "Filtri",
+          "Riduce l’elenco ai valori utili, come stato, ente o priorità.",
+          "Seleziona un valore nel filtro disponibile sopra la tabella.",
+          "Combina la ricerca con l’ordinamento delle intestazioni."
+        ],
+        [
+          "Esportazione Excel/PDF",
+          "Scarica un riepilogo o l’elenco della pagina nei formati disponibili.",
+          "Usa il comando di esportazione nella pagina interessata.",
+          "Controlla i filtri applicati prima di esportare."
+        ],
+        [
+          "Dettaglio",
+          "Apre tutti i campi di una singola riga.",
+          "Seleziona Dettaglio sulla riga che vuoi consultare.",
+          "Da qui puoi anche rimuovere la voce."
+        ],
+        [
+          "Cambio stato",
+          "Aggiorna lo stato di una riga quando la pagina ha una colonna di stato.",
+          "Usa Cambia stato sulla riga interessata.",
+          "Il filtro per stato aiuta a verificare il risultato."
+        ]
+      ],
+      "form": [
+        "Sezione",
+        "A cosa serve",
+        "Come si usa",
+        "Suggerimento"
+      ],
+      "behavior": {
+        "v": 1,
+        "striped": true,
+        "stripe": "blue"
+      }
     }
   ],
-  "layout": "cruscotto"
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "blu-istituzionale",
+    "fonts": "moderno"
+  }
 }
